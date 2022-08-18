@@ -26,4 +26,5 @@ This defines the exact location a monster spawns in. It consists of 3 floats, X,
 
 **Note:** If you **don't** want to define custom coordinates, set the `Coordinates` property to `null`. However keep in mind that, unless a spawn already exists (in which case, why even do this?), you *have* to define your own coordinates.
 
+7. If you want to lock your spawn file to a specific quest only, you can change the `QuestID` property to reflect your quest ID. Otherwise leave it at -1.
 7. Save everything, and edit your quest to reflect the `SetName` you defined in the spawn file.
