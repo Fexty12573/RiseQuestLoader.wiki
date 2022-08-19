@@ -28,3 +28,26 @@ This defines the exact location a monster spawns in. It consists of 3 floats, X,
 
 7. If you want to lock your spawn file to a specific quest only, you can change the `QuestID` property to reflect your quest ID. Otherwise leave it at -1.
 7. Save everything, and edit your quest to reflect the `SetName` you defined in the spawn file.
+
+## Map IDs
+```json
+{
+    "0": "Stage_Name_00",
+    "1": "Shrine Ruins",
+    "2": "Sandy Plains",
+    "3": "Flooded Forest",
+    "4": "Frost Caverns",
+    "5": "Lava Caverns",
+    "6": "Stage_Name_06",
+    "7": "Red Stronghold",
+    "8": "Stage_Name_08",
+    "9": "Infernal Springs",
+    "10": "Arena",
+    "11": "Coral Palace",
+    "12": "Jungle",
+    "13": "Citadel",
+    "14": "Forlorn Arena",
+    "15": "Yawning Abyss",
+    "16": "Stage_Name_42"
+}
+```
